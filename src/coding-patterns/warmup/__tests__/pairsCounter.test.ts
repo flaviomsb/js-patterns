@@ -11,7 +11,10 @@ describe('pairsCounter', () => {
     [[1, 1, 1, 1], 6],
     [[1, 2, 3], 0],
     [[], 0],
-  ])('%s should have %s pairs', (nums: number[], expectedPairsCount: number) => {
-    expect(pairsCounter(nums)).toEqual(expectedPairsCount);
-  });
+  ])(
+    '%s should have %s pairs',
+    (nums: number[], expectedPairsCount: number) => {
+      expect(pairsCounter(nums)).toEqual(expectedPairsCount);
+    },
+  );
 });
