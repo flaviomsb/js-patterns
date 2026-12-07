@@ -41,8 +41,11 @@ export default defineConfig(
           destructuredArrayIgnorePattern: '^_',
           varsIgnorePattern: '^_',
           ignoreRestSiblings: true,
-        }
+        },
       ],
     },
+  },
+  {
+    ignores: ['jest.config.js'],
   },
 );
