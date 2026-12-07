@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import mergeSort from './mergeSort';
 
 describe('mergeSort', () => {

@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import fizzBuzz, { fizzBuzzFp } from './fizzBuzz';
 
 describe('Fizz buzz', () => {

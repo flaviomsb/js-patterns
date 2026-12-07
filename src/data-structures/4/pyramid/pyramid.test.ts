@@ -1,4 +1,3 @@
-import { test, expect } from '@jest/globals';
 import pyramid from './pyramid';
 
 beforeEach(() => {

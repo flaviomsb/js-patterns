@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import { PriorityLevel, PriorityNode } from './PriorityNode';
 
 describe('PriorityNode', () => {

@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import { reverseVowelsFunctional, reverseVowels } from '../reverseVowels';
 
 describe('Reverse wowels chanllenge', () => {

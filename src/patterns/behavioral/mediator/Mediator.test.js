@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import Mediator from './Mediator';
 import Participant from './Participant';
 

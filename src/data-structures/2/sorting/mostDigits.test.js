@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import mostDigits from './mostDigits';
 
 describe('mostDigits', () => {

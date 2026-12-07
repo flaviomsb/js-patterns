@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import { transformTranslations } from './transformTranslations';
 
 describe('transformTranslations', () => {

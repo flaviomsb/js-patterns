@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import minIncrementForUnique from '../minIncrementForUnique';
 
 describe('minIncrementForUnique', () => {

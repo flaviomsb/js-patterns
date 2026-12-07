@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 /**
  * In this exercise, you need to look for a currency symbol followed by digits and wrap them in ***.
  *

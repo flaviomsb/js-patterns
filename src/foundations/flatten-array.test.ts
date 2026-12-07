@@ -1,5 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
-
 describe('flatten 2D array', () => {
   const arr = [
     [1, 23],

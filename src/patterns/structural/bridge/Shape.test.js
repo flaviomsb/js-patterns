@@ -1,4 +1,3 @@
-import { describe, test, expect } from '@jest/globals';
 import RasterRenderer from './RasterRenderer';
 import Square from './Square';
 import Triangle from './Triangle';
