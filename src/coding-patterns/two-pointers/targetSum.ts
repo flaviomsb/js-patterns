@@ -2,10 +2,7 @@ export type SumPair = [i: number, j: number];
 
 export const NOT_FOUND: SumPair = [-1, -1];
 
-export function targetSum(
-  nums: number[],
-  target: number,
-): SumPair {
+export function targetSum(nums: number[], target: number): SumPair {
   let i = 0;
   let j = nums.length - 1;
 
