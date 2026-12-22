@@ -44,6 +44,8 @@
   "allowScripts": {
     "core-js@3.29.1": true,
     "fsevents@2.3.3": true,
-    "unrs-resolver@1.11.1": true
+    "unrs-resolver@1.11.1": true,
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.32": true
   }
 }
